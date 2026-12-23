@@ -3,6 +3,11 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 ----
 
+## [v1.10.1] - 2026-12-23
+
+### Fix
+- require patched pint and phpunit releases
+
 ## [v1.10.0] - 2026-11-03
 
 ### Feat(views)
